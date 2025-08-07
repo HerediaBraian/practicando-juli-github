@@ -17,7 +17,9 @@ namespace TUP_PI_EF_GIMNASIO.Datos
         {
             conexion = new SqlConnection(CadenaConexion);
         }
-        // 
+
+        // comentario hecho por julian
+
         private void Conectar()
         {
             conexion.Open();

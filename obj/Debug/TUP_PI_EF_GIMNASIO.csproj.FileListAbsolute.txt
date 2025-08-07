@@ -1,0 +1,33 @@
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\bin\Debug\TUP_PI_EF_DGR.exe.config
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\bin\Debug\TUP_PI_EF_DGR.exe
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\bin\Debug\TUP_PI_EF_DGR.pdb
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.AssemblyReference.cache
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_GIMNASIO.Presentacion.FrmGimnasio.resources
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_GIMNASIO.Presentacion.FrmReserva.resources
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_DGR.Properties.Resources.resources
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.GenerateResource.cache
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.CoreCompileInputs.cache
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_DGR.exe
+C:\Users\djneo\Downloads\TUP_PI_EF_GIMNASIO\TUP_PI_EF_MUNI\obj\Debug\TUP_PI_EF_DGR.pdb
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\bin\Debug\TUP_PI_EF_DGR.exe.config
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\bin\Debug\TUP_PI_EF_DGR.exe
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\bin\Debug\TUP_PI_EF_DGR.pdb
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.AssemblyReference.cache
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.Presentacion.FrmGimnasio.resources
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.Presentacion.FrmReserva.resources
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_DGR.Properties.Resources.resources
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.GenerateResource.cache
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.CoreCompileInputs.cache
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_DGR.exe
+D:\UTN\ProgramacionI\2025\ExamenTUPPI05082025\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_DGR.pdb
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\bin\Debug\TUP_PI_EF_DGR.exe.config
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\bin\Debug\TUP_PI_EF_DGR.exe
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\bin\Debug\TUP_PI_EF_DGR.pdb
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.AssemblyReference.cache
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.Presentacion.FrmGimnasio.resources
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.Presentacion.FrmReserva.resources
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_DGR.Properties.Resources.resources
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.GenerateResource.cache
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_GIMNASIO.csproj.CoreCompileInputs.cache
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_DGR.exe
+C:\Users\compu\OneDrive\Escritorio\TUP\Programacion I\LOGICA\TUP_PI_EF_GIMNASIO\TUP_PI_EF_GIMNASIO\obj\Debug\TUP_PI_EF_DGR.pdb
